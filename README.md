@@ -1,4 +1,6 @@
-[![My GitFut card](https://gitfut.com/sinbumu.png)](https://gitfut.com/sinbumu)
+<a href="https://gitfut.com/sinbumu">
+  <img src="https://gitfut.com/sinbumu.png" alt="My GitFut card" width="400" />
+</a>
 
 ## Tech Stack
 
